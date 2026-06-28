@@ -7,7 +7,7 @@ test.describe('Sauce Demo Shopify Search Tests', () => {
     const search = new SearchPage(page);
 
     await search.goto();
-    await search.searchFor('fail on purpose');
+    await search.searchFor('heels');
 
     await search.expectResultsVisible();
     await testInfo.attach('search-results', {
