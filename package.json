@@ -1,0 +1,19 @@
+{
+    "name": "sauce-shop-ui",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test",
+        "test:archive": "npm run test",
+        "archive:reports": "node ./scripts/archive-reports.js",
+        "report": "npx playwright show-report playwright-report"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@playwright/test": "^1.61.1",
+        "@types/node": "^26.0.1"
+    }
+}
