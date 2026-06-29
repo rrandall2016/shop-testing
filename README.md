@@ -479,4 +479,3 @@ This project demonstrates:
 - 🧪 **End-to-end testing** of real workflows (login → checkout)
 - 📈 **Scalable design** for easy test additions
 
-Perfect for demonstrating QA automation expertise to hiring managers. 🚀
