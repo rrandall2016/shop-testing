@@ -42,8 +42,8 @@ export default defineConfig({
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
-    }
-    // ,
+    },
+    // We can uncomment for cross browser testing, but for now we will focus on Chrome only to speed up the test suite.
     // {
     //   name: 'firefox',
     //   use: { ...devices['Desktop Firefox'] },
